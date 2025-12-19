@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning - AI Learning</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="icon" href="../assets/images/ai-illustration.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <a class="site-title" href="../index.html">AI Learning</a>
+            <nav class="main-nav">
+                <a href="ai-intro.html">What is AI</a>
+                <a href="types-of-ai.html">Types of AI</a>
+                <a href="machine-learning.html">Machine Learning</a>
+                <a href="deep-learning.html">Deep Learning</a>
+                <a href="generative-ai.html">Generative AI</a>
+                <a href="applications.html">Applications</a>
+                <a href="about.html">About</a>
+                <a href="careers.html">Careers</a>
+            </nav>
+        </header>
+
+        <header>
+            <h1>Machine Learning</h1>
+        </header>
+
+        <div class="intro">
+            <p>Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn and improve from experience without being explicitly programmed for every task. Instead of writing code with specific instructions for every possible scenario, we give machines data and let them find patterns and make decisions on their own.</p>
+            
+            <p>Think of it this way: traditional programming tells a computer exactly what to do step by step. Machine Learning shows a computer many examples and lets it figure out the rules itself. It's like teaching someone to ride a bicycle—you don't explain every muscle movement, you let them practice and learn from experience.</p>
+            
+            <p>Machine Learning powers many of the AI applications we use daily. When Netflix recommends a movie you might like, when your email filters spam, or when your phone recognizes your face—all of these use Machine Learning algorithms working behind the scenes.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>How Machine Learning Works</h2>
+            <p>Machine Learning works in three main steps:</p>
+            <ol style="margin-left: 2rem; margin-top: 1rem; line-height: 2;">
+                <li><strong>Training:</strong> We feed the algorithm lots of data (called training data) with examples and correct answers.</li>
+                <li><strong>Learning:</strong> The algorithm finds patterns and relationships in the data to create a model.</li>
+                <li><strong>Prediction:</strong> The trained model can now make predictions or decisions on new, unseen data.</li>
+            </ol>
+            
+            <p>For example, to create a spam filter, we show the algorithm thousands of emails labeled as "spam" or "not spam." It learns what words and patterns indicate spam. Then, when you receive a new email, it uses what it learned to predict whether it's spam.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Types of Machine Learning</h2>
+            
+            <h3>1. Supervised Learning</h3>
+            <p>In supervised learning, we provide the algorithm with labeled training data—data that includes both the input and the correct output. The algorithm learns to map inputs to outputs by studying these examples.</p>
+            
+            <p><strong>Example:</strong> Teaching a computer to recognize cats by showing it thousands of photos labeled "cat" or "not cat." After training, it can identify cats in new photos.</p>
+            
+            <p><strong>Common Algorithms:</strong></p>
+            <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                <li><strong>Linear Regression:</strong> Predicts continuous values (like house prices based on size, location)</li>
+                <li><strong>Logistic Regression:</strong> Classifies data into categories (like email spam or not spam)</li>
+                <li><strong>Decision Trees:</strong> Makes decisions by asking yes/no questions (like a flowchart)</li>
+                <li><strong>Random Forest:</strong> Uses multiple decision trees together for better accuracy</li>
+                <li><strong>Support Vector Machines (SVM):</strong> Finds the best boundary to separate different classes</li>
+                <li><strong>Naive Bayes:</strong> Uses probability to classify data (great for text classification)</li>
+                <li><strong>K-Nearest Neighbors (KNN):</strong> Classifies based on similarity to nearby examples</li>
+            </ul>
+            
+            <h3>2. Unsupervised Learning</h3>
+            <p>In unsupervised learning, we give the algorithm data without labels or correct answers. The algorithm finds hidden patterns, groups similar data together, or discovers structure in the data on its own.</p>
+            
+            <p><strong>Example:</strong> Analyzing customer purchase data to find groups of customers with similar buying habits, even though we didn't tell the algorithm what groups to look for.</p>
+            
+            <p><strong>Common Algorithms:</strong></p>
+            <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                <li><strong>K-Means Clustering:</strong> Groups similar data points together (like grouping customers by behavior)</li>
+                <li><strong>Hierarchical Clustering:</strong> Creates a tree-like structure of data groups</li>
+                <li><strong>DBSCAN:</strong> Finds clusters of any shape in data</li>
+                <li><strong>Principal Component Analysis (PCA):</strong> Reduces data complexity while keeping important information</li>
+                <li><strong>Apriori Algorithm:</strong> Finds associations and relationships in data (like "people who buy bread also buy butter")</li>
+            </ul>
+            
+            <h3>3. Reinforcement Learning</h3>
+            <p>In reinforcement learning, an agent learns by interacting with an environment. It receives rewards for good actions and penalties for bad actions, learning through trial and error to maximize rewards.</p>
+            
+            <p><strong>Example:</strong> Teaching a computer to play chess by letting it play millions of games. It learns which moves lead to winning (reward) and which lead to losing (penalty).</p>
+            
+            <p><strong>Common Algorithms:</strong></p>
+            <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                <li><strong>Q-Learning:</strong> Learns the best action to take in each situation</li>
+                <li><strong>Deep Q-Network (DQN):</strong> Combines Q-Learning with neural networks for complex problems</li>
+                <li><strong>Policy Gradient:</strong> Learns a policy (strategy) directly</li>
+                <li><strong>Actor-Critic:</strong> Combines value-based and policy-based methods</li>
+            </ul>
+            
+            <h3>4. Semi-Supervised Learning</h3>
+            <p>This combines supervised and unsupervised learning. We use a small amount of labeled data and a large amount of unlabeled data. It's useful when labeling data is expensive or time-consuming.</p>
+            
+            <p><strong>Example:</strong> Training a model to recognize medical images. We have a few labeled examples (expensive to get from doctors) and many unlabeled images. The algorithm uses both to learn.</p>
+            
+            <h3>5. Transfer Learning</h3>
+            <p>Transfer learning takes knowledge learned from one task and applies it to a different but related task. Instead of training from scratch, we use a pre-trained model and adapt it.</p>
+            
+            <p><strong>Example:</strong> Using a model trained to recognize general objects, then fine-tuning it to recognize specific types of medical conditions in X-rays.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>Popular Machine Learning Algorithms Explained</h2>
+            
+            <h3>Linear Regression</h3>
+            <p>Predicts a continuous value (like price, temperature, or sales) based on input features. It finds the best straight line through data points.</p>
+            
+            <h3>Logistic Regression</h3>
+            <p>Used for classification problems (yes/no, spam/not spam). It predicts the probability that something belongs to a particular category.</p>
+            
+            <h3>Decision Trees</h3>
+            <p>Creates a tree-like model of decisions. Each branch represents a choice, leading to a final decision. Easy to understand and interpret.</p>
+            
+            <h3>Random Forest</h3>
+            <p>Uses many decision trees and combines their predictions. More accurate than a single tree and less prone to errors.</p>
+            
+            <h3>Neural Networks</h3>
+            <p>Inspired by the human brain, these networks consist of interconnected nodes (neurons) that process information. They're powerful but require lots of data.</p>
+            
+            <h3>K-Means Clustering</h3>
+            <p>Groups data into K clusters based on similarity. Useful for customer segmentation, image compression, and finding patterns.</p>
+            
+            <h3>Support Vector Machines (SVM)</h3>
+            <p>Finds the optimal boundary (hyperplane) that separates different classes of data. Works well for classification tasks.</p>
+        </div>
+
+        <div class="examples-section">
+            <h3>Real-World Applications</h3>
+            <ul>
+                <li><strong>Supervised Learning:</strong> Email spam detection, medical diagnosis, credit card fraud detection, image recognition</li>
+                <li><strong>Unsupervised Learning:</strong> Customer segmentation, recommendation systems, anomaly detection, market research</li>
+                <li><strong>Reinforcement Learning:</strong> Game-playing AI (Chess, Go), autonomous vehicles, robotics, resource management</li>
+                <li><strong>Transfer Learning:</strong> Medical imaging, language translation, voice recognition</li>
+            </ul>
+        </div>
+
+        <div class="key-takeaways">
+            <h3>Key Takeaways</h3>
+            <ul>
+                <li>Machine Learning enables computers to learn from data without explicit programming</li>
+                <li>ML works by training on data, learning patterns, and making predictions on new data</li>
+                <li>Supervised Learning uses labeled data to learn input-output mappings</li>
+                <li>Unsupervised Learning finds patterns in unlabeled data</li>
+                <li>Reinforcement Learning learns through trial and error with rewards and penalties</li>
+                <li>Common supervised algorithms include Linear/Logistic Regression, Decision Trees, Random Forest, SVM</li>
+                <li>Common unsupervised algorithms include K-Means, Hierarchical Clustering, PCA</li>
+                <li>Reinforcement Learning uses algorithms like Q-Learning and DQN</li>
+                <li>Semi-Supervised Learning combines labeled and unlabeled data</li>
+                <li>Transfer Learning applies knowledge from one task to another</li>
+                <li>Different algorithms are suited for different types of problems</li>
+                <li>Machine Learning powers most modern AI applications we use daily</li>
+            </ul>
+        </div>
+
+        <div class="next-preview">
+            <strong>Next Topic:</strong> Deep Learning Overview
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn" class="btn btn-secondary">← Previous</button>
+            <button id="nextBtn" class="btn btn-primary">Next →</button>
+        </div>
+
+        <footer class="site-footer">
+            <p>&copy; 2025 AI Learning • <a href="../README.md">Project README</a></p>
+        </footer>
+    </div>
+
+    <script src="../assets/js/navigation.js"></script>
+</body>
+</html>
+
+
+
+
